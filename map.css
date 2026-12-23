@@ -73,6 +73,8 @@ html{scroll-snap-type:y mandatory}
 .start-layout{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
 .scene h2,.scene h3,.scene p{overflow-wrap:anywhere}
 .network-grid,.approach-grid,.case-grid{min-width:0}
+/* Legacy floating marker must never overlay the navigation labels. */
+.route-indicator{display:none!important}
 .lab-card,.approach-card,.case{max-width:100%}
 html:not([lang="ru"]) [data-t="labPractice"]{display:none}
 .timeline article{grid-template-columns:minmax(0,130px) minmax(0,1fr)}

@@ -74,10 +74,9 @@ setLanguage(lang);
 const scenes=[...document.querySelectorAll(".scene")],nav=[...document.querySelectorAll(".route-nav a")],road=document.querySelector(".road-progress"),routeNav=document.querySelector(".route-nav");
 let activeIndex=-1;
 function activateScene(index){if(index===activeIndex)return;activeIndex=index;scenes.forEach((s,i)=>s.classList.toggle("is-active",i===index));nav.forEach((n,i)=>{n.classList.toggle("active",i===index);if(i===index)n.setAttribute("aria-current","location");else n.removeAttribute("aria-current")})}
-const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting)activateScene(scenes.indexOf(entry.target))}),{threshold:.45});
-scenes.forEach(s=>observer.observe(s));
+function updateActiveScene(){const marker=document.querySelector(".mapbar").offsetHeight+(innerHeight-document.querySelector(".mapbar").offsetHeight)*.35;let index=0;scenes.forEach((scene,i)=>{if(scene.getBoundingClientRect().top<=marker)index=i});if(scrollY+innerHeight>=document.documentElement.scrollHeight-2)index=scenes.length-1;activateScene(index)}
 function sizeRoad(){const headerHeight=document.querySelector(".mapbar").offsetHeight;document.querySelector(".roadmap").style.height=`${Math.max(1,innerHeight-headerHeight)}px`;document.querySelector(".roadmap").style.top=`${headerHeight}px`;updateRoad()}
-let pending=false;function updateRoad(){const max=document.documentElement.scrollHeight-innerHeight;const ratio=max?Math.min(1,scrollY/max):0;const visibleProgress=.055+ratio*.945;road.style.strokeDashoffset=String(1000*(1-visibleProgress));pending=false}
+let pending=false;function updateRoad(){const max=document.documentElement.scrollHeight-innerHeight;const ratio=max?Math.min(1,scrollY/max):0;const visibleProgress=.055+ratio*.945;road.style.strokeDashoffset=String(1000*(1-visibleProgress));updateActiveScene();pending=false}
 addEventListener("scroll",()=>{if(!pending){requestAnimationFrame(updateRoad);pending=true}},{passive:true});
 addEventListener("resize",()=>{sizeRoad();if(nav.find(n=>n.classList.contains("active"))){activeIndex=-1;activateScene(nav.findIndex(n=>n.classList.contains("active")))}});
 new ResizeObserver(sizeRoad).observe(document.querySelector(".journey"));
