@@ -118,6 +118,13 @@ html:not([lang="ru"]) [data-t="labPractice"]{display:none}
   .contact-links a{max-width:100%;overflow-wrap:anywhere}
 }
 
+/* One fixed marker per stop; no floating connector over the labels. */
+.route-nav a.active{
+  transform:none;background:var(--mint);border-color:var(--mint);
+  box-shadow:0 0 0 5px rgba(123,216,199,.14),0 0 14px rgba(123,216,199,.4);
+}
+.route-nav a span{pointer-events:none}
+
 /* The route stays in the left gutter, never underneath headings or dates. */
 :root{--scene-gutter:clamp(76px,12vw,190px)}
 .scene{padding-inline-start:var(--scene-gutter)}

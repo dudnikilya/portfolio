@@ -72,9 +72,8 @@ function setLanguage(value){lang=value;document.documentElement.lang=lang==="sr"
 langBtns.forEach(b=>b.addEventListener("click",()=>setLanguage(b.dataset.lang)));
 setLanguage(lang);
 const scenes=[...document.querySelectorAll(".scene")],nav=[...document.querySelectorAll(".route-nav a")],road=document.querySelector(".road-progress"),routeNav=document.querySelector(".route-nav");
-const indicator=document.createElement("span");indicator.className="route-indicator";indicator.setAttribute("aria-hidden","true");routeNav.append(indicator);
-let activeIndex=-1,indicatorTimer;
-function activateScene(index){scenes.forEach((s,i)=>s.classList.toggle("is-active",i===index));nav.forEach((n,i)=>n.classList.toggle("active",i===index));if(index===activeIndex)return;activeIndex=index;const current=nav[index];if(!current)return;const navTop=routeNav.getBoundingClientRect().top;const start=current.getBoundingClientRect().top-navTop+current.offsetHeight/2;const next=nav[index+1];const end=next?next.getBoundingClientRect().top-navTop+next.offsetHeight/2:start;indicator.style.setProperty("--route-y",`${start}px`);indicator.style.setProperty("--route-length",`${Math.max(0,end-start)}px`);indicator.classList.toggle("is-connecting",Boolean(next));clearTimeout(indicatorTimer);indicatorTimer=setTimeout(()=>indicator.classList.remove("is-connecting"),950)}
+let activeIndex=-1;
+function activateScene(index){if(index===activeIndex)return;activeIndex=index;scenes.forEach((s,i)=>s.classList.toggle("is-active",i===index));nav.forEach((n,i)=>{n.classList.toggle("active",i===index);if(i===index)n.setAttribute("aria-current","location");else n.removeAttribute("aria-current")})}
 const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting)activateScene(scenes.indexOf(entry.target))}),{threshold:.45});
 scenes.forEach(s=>observer.observe(s));
 function sizeRoad(){const headerHeight=document.querySelector(".mapbar").offsetHeight;document.querySelector(".roadmap").style.height=`${Math.max(1,innerHeight-headerHeight)}px`;document.querySelector(".roadmap").style.top=`${headerHeight}px`;updateRoad()}
