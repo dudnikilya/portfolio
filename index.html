@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#09121d">
+  <title>Илья Дудник — портфолио</title>
+  <link rel="stylesheet" href="map.css">
+</head>
+<body>
+  <header class="mapbar">
+    <div class="bar-tools" style="margin-left:auto">
+      <div class="languages" aria-label="Language">
+        <button data-lang="ru" class="active">RU</button><button data-lang="en">EN</button><button data-lang="sr">SR</button>
+      </div>
+    </div>
+  </header>
+  <svg class="roadmap" viewBox="0 0 180 1000" preserveAspectRatio="none" aria-hidden="true">
+    <path class="road-base" d="M108 0 C119 180 97 320 108 500 C119 680 97 820 108 1000"/>
+    <path class="road-progress" d="M108 0 C119 180 97 320 108 500 C119 680 97 820 108 1000" pathLength="1000"/>
+  </svg>
+  <nav class="route-nav" aria-label="Resume sections">
+    <a href="#start" class="active"><i></i><span data-t="nodeHome">Старт</span></a>
+    <a href="#projects"><i></i><span data-t="nodeProjects">Проекты</span></a>
+    <a href="#career"><i></i><span data-t="nodeCareer">Опыт</span></a>
+    <a href="#approach"><i></i><span data-t="nodeApproach">Подход</span></a>
+    <a href="#network"><i></i><span data-t="nodeNetwork">Сети</span></a>
+    <a href="#development"><i></i><span data-t="nodeDevelopment">Развитие</span></a>
+    <a href="#contact"><i></i><span data-t="nodeContact">Контакт</span></a>
+  </nav>
+  <main class="journey">
+    <section class="scene scene-start" id="start">
+      <div class="scene-inner start-layout">
+        <div class="scene-copy">
+          <h1 data-t="headline">Реализация<br><em>телекоммуникационных проектов.</em></h1>
+        </div>
+        <aside class="start-side profile-card"><img class="profile-photo" src="assets/profile.jpg" alt="Илья Дудник"><p class="profile-role" data-t="intro">Координатор включений</p><h2 data-t="name">Илья Дудник</h2><p class="profile-location" data-t="city">Белград, Сербия · 24 года</p></aside>
+      </div>
+      <div class="scroll-cue"><span data-t="scrollCue">Листайте вниз</span><i aria-hidden="true">↓</i></div>
+    </section>
+    <section class="scene scene-projects" id="projects">
+      <div class="scene-inner"><header class="scene-heading"><p class="eyebrow">01 / <span data-t="nodeProjects">ПРОЕКТЫ</span></p><h2 data-t="projectsTitle">Реализация технических проектов</h2></header>
+        <div class="case-grid">
+          <article class="case"><b class="case-scale">250+ <small data-t="scale1">каналов</small></b><h3 data-t="p1">Защищённые каналы связи</h3><p data-t="p1d">Для аппаратно-программного комплекса заказчика по обработке видеоизображений. Согласование требований, координация операторов и подрядчиков, контроль этапов реализации.</p></article>
+          <article class="case"><b class="case-scale">40+ <small data-t="scale2">филиалов</small></b><h3 data-t="p2">Защищённая сеть филиалов</h3><p data-t="p2d">Координация подключений и технических работ для объединения филиалов в защищённую сеть.</p></article>
+          <article class="case"><b class="case-scale">50+ <small data-t="scale3">подключений</small></b><h3 data-t="p3">Корпоративные подключения</h3><p data-t="p3d">Организация подключений к интернету, каналам связи и телефонии для корпоративных клиентов.</p></article>
+          <article class="case"><b class="case-scale">3 <small data-t="scale4">объекта</small></b><h3 data-t="p4">Связь между дата-центрами</h3><p data-t="p4d">Координация размещения инфраструктуры заказчика в дата-центрах и организации связи между ними по тёмным волокнам.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="scene scene-career" id="career">
+      <div class="scene-inner"><header class="scene-heading"><p class="eyebrow">02 / <span data-t="nodeCareer">ОПЫТ</span></p><h2 data-t="careerTitle">Управление проектами — мой основной фокус</h2><p class="lede" data-t="careerLead">Опыт в продажах и обслуживании клиентов — часть моего прошлого. Сейчас я развиваюсь в направлении сетевой инженерии и системного администрирования.</p></header>
+        <div class="timeline">
+          <article><time>2024 — …</time><div><h3 data-t="job1">Менеджер проектов</h3><p data-t="job1d">Комфортел</p></div></article>
+          <article><time>2024</time><div><h3 data-t="job2">Менеджер по продажам</h3><p>Samsung</p></div></article>
+          <article><time>2023 — 24</time><div><h3 data-t="job3">Специалист офиса обслуживания</h3><p>Beeline</p></div></article>
+          <article><time>2023</time><div><h3 data-t="job4">Директор магазина</h3><p>TELE2</p></div></article>
+          <article><time>2021 — 22</time><div><h3 data-t="job5">Менеджер ресторана</h3><p>Dodo Pizza</p></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="scene scene-approach" id="approach">
+      <div class="scene-inner"><header class="scene-heading"><p class="eyebrow">03 / <span data-t="nodeApproach">ПОДХОД</span></p><h2 data-t="approachTitle">Как я работаю</h2><p class="lede" data-t="approachLead">Общаюсь вежливо и всегда стараюсь посмотреть на проект глазами заказчика.</p></header>
+        <div class="approach-grid"><article class="approach-card"><h3 data-t="approach1Title">Выявляю запрос</h3><p data-t="approach1">Выясняю, что важно заказчику, и уточняю детали.</p></article><article class="approach-card"><h3 data-t="approach2Title">Совместно с командой вырабатываем техническое решение</h3><p data-t="approach2">Отталкиваемся от запроса заказчика.</p></article><article class="approach-card"><h3 data-t="approach3Title">Контролирую выполнение и сроки</h3><p data-t="approach3">Слежу за ходом работ и сроками, поддерживаю связь с участниками.</p></article><article class="approach-card"><h3 data-t="approach4Title">Дополнительные согласования</h3><p data-t="approach4">По ходу реализации нередко готовлю официальные письма владельцам инфраструктуры, чтобы согласовать необходимые работы.</p></article><article class="approach-card"><h3 data-t="approach5Title">Тестируем и сдаём услугу</h3><p data-t="approach5">Тестируем услугу с заказчиком и фиксируем её принятие.</p></article></div>
+      </div>
+    </section>
+    <section class="scene scene-network" id="network">
+      <div class="scene-inner"><header class="scene-heading"><p class="eyebrow">04 / <span data-t="nodeNetwork">СЕТИ</span></p><h2 data-t="networkTitle">Сетевые технологии и практика</h2><p class="lede" data-t="networkLead">Настраиваю и проверяю технологии в учебных стендах в рамках подготовки к экзамену CCNA.</p></header>
+        <div class="network-grid">
+          <article class="lab-card"><span data-t="switchingLabel">КОММУТАЦИЯ</span><h3 data-t="switchingTitle">Коммутация</h3><div class="tags"><b>VLAN · 802.1Q</b><b>STP / Rapid PVST+</b><b>EtherChannel · LACP / PAgP</b><b>SVI · ROAS</b><b>ARP</b></div></article>
+          <article class="lab-card"><span data-t="routingLabel">МАРШРУТИЗАЦИЯ</span><h3 data-t="routingTitle">Маршрутизация</h3><div class="tags"><b>Static / default routes</b><b>RIPv2</b><b>EIGRP</b><b>OSPF</b><b>IPv4 · VLSM</b><b>IPv6</b></div></article>
+          <article class="lab-card"><span data-t="resilienceLabel">ДИАГНОСТИКА</span><h3 data-t="resilienceTitle">Проверка связности</h3><div class="tags"><b>Ping</b><b>Traceroute</b></div></article>
+          <article class="lab-card network-wide"><span data-t="toolsLabel">СРЕДА ПРАКТИКИ</span><h3 data-t="toolsTitle">Настройка и проверка сети</h3><div class="tags"><b>Cisco IOS CLI</b><b>Cisco Packet Tracer</b><b>EVE-NG</b><b>RouterOS</b></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="scene scene-development" id="development">
+      <div class="scene-inner"><header class="scene-heading"><p class="eyebrow">05 / <span data-t="nodeDevelopment">РАЗВИТИЕ</span></p><h2 data-t="developmentTitle">Дальше — системное администрирование</h2><p class="lede" data-t="developmentLead">Последовательно расширяю техническую базу и стремлюсь со временем перейти к роли сетевого инженера или системного администратора.</p></header>
+        <div class="development-path"><article><span>01</span><div><h3 data-t="dev1Title">Укрепляю сетевую базу</h3><p data-t="dev1">Продолжаю изучать маршрутизацию, коммутацию и диагностику сетей в рамках CCNA.</p></div></article><article><span>02</span><div><h3 data-t="dev2Title">Linux и администрирование</h3><p data-t="dev2">Следующий этап обучения — Linux, основы системного администрирования и устранение типовых неисправностей.</p></div></article><article><span>03</span><div><h3 data-t="dev3Title">Windows Server и Active Directory</h3><p data-t="dev3">Планирую освоить основы доменной инфраструктуры и управления учётными записями.</p></div></article></div>
+      </div>
+    </section>
+    <section class="scene scene-contact" id="contact">
+      <div class="scene-inner contact-inner"><p class="eyebrow">06 / <span data-t="nodeContact">КОНТАКТЫ</span></p><h2 data-t="contactTitle">Где могу быть полезен</h2><p class="lede" data-t="contactLead">Открыт к стартовым позициям с обучением. Практического опыта в перечисленных ниже направлениях пока нет.</p>
+        <div class="opportunity-list"><span data-t="opp1">Техническая поддержка</span><span data-t="opp2">Монтаж оборудования и систем</span><span data-t="opp3">Видеонаблюдение</span><span data-t="opp4">Настройка сетевого оборудования</span><span data-t="opp5">Умный дом</span></div>
+        <div class="contact-links"><a href="mailto:dudnik.ilya@icloud.com" data-t="email">Почта</a><a href="https://t.me/dudnikilya">Telegram</a><a href="https://www.instagram.com/dudnikilya">Instagram</a><a class="pdf-link" href="assets/ilya-dudnik-cv-ru.pdf" id="pdf-link" download data-t="pdf">Скачать PDF ↓</a></div>
+      </div>
+    </section>
+  </main>
+  <script src="map.js"></script>
+</body>
+</html>
